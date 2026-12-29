@@ -81,3 +81,15 @@ The previously coined word for “father” was recalled by the creator on 2026-
 - Origin: Vaeltharyn laethar (to laugh) + Virelanthar ralir (to laugh), in that order. Sources: https://github.com/BEKW-code/Vaeltharyn/blob/main/06_Dictionnaire_FR_Vaeltharyn.md and https://github.com/BEKW-code/Virelanthar/blob/main/Lexicon.json.
 - Usage example (proposed): `Mi laethar’ralir.` — I defuse malice through creative absurdity. / Je désamorce la malveillance par l’absurde créatif.
 - Compatibility: adopted hybrid with a specialized meaning, not a literal translation of its constituent roots. Distinct from ordinary laughter and from amplifying excellence through joy or beauty. Adoption applies to this register, not independently to Vaeltharyn canon.
+
+## L-007 — Kervar’keran
+
+- Adoption date: 2026-12-29
+- Status: ADOPTED — approved by the creator in conversation.
+- Class: verb (Vaeltharyn–Virelanthar hybrid).
+- Pronunciation (proposed): ker-var ker-an.
+- English: To engineer deliberately for enduring excellence, integrating structural elegance, durability, repairability and material integrity from the outset. The philosophical inverse of planned obsolescence.
+- Français : Concevoir et construire délibérément pour une excellence durable, en intégrant dès le départ l’élégance structurelle, la durabilité, la réparabilité et l’intégrité des matériaux. L’inverse philosophique de l’obsolescence programmée.
+- Origin: Vaeltharyn kervar (to build) + Virelanthar keran (design; plan). Sources: https://github.com/BEKW-code/Vaeltharyn/blob/main/06_Dictionnaire_FR_Vaeltharyn.md and https://github.com/BEKW-code/Virelanthar/blob/main/Lexicon.json.
+- Usage example (proposed): `Mi kervar’keran.` — I engineer deliberately for enduring excellence. / Je conçois et construis délibérément pour une excellence durable.
+- Compatibility: specialized hybrid verb, not a literal translation of its roots. Deliberate construction, not joy or personal attribution, is the governing principle. Examples of inspiration include Japanese timber joinery, the Loretto staircase and Vaeltharyn weave. Adoption applies to this register, not independently to Vaeltharyn canon.
