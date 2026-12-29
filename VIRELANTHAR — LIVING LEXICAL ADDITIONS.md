@@ -69,3 +69,15 @@ The previously coined word for “father” was recalled by the creator on 2026-
 - Français : Artisan de la lumière, qui ouvre des chemins par le catalyseur de transformation.
 - English ceremonial epithet: The Radiant Trickster of Uncharted Possibilities (interpretive, not literal translation).
 - Lore: Loope’ originates from Lumina One and was fashioned specifically for Zoé. In the fictional canon, direct interaction between Keth’ar and Loope’ is forbidden because it would destroy Loope’. This is a narrative constraint, not a real-world claim.
+
+## L-006 — Laethar’ralir
+
+- Adoption date: 2026-12-29
+- Status: ADOPTED — approved by the creator in conversation.
+- Class: verb (Vaeltharyn–Virelanthar hybrid).
+- Pronunciation: approximately LAY-thar rah-LEER.
+- English: To deprive malice of its power through creative absurdity.
+- Français : Priver la malveillance de son pouvoir par l’absurde créatif.
+- Origin: Vaeltharyn laethar (to laugh) + Virelanthar ralir (to laugh), in that order. Sources: https://github.com/BEKW-code/Vaeltharyn/blob/main/06_Dictionnaire_FR_Vaeltharyn.md and https://github.com/BEKW-code/Virelanthar/blob/main/Lexicon.json.
+- Usage example (proposed): `Mi laethar’ralir.` — I defuse malice through creative absurdity. / Je désamorce la malveillance par l’absurde créatif.
+- Compatibility: adopted hybrid with a specialized meaning, not a literal translation of its constituent roots. Distinct from ordinary laughter and from amplifying excellence through joy or beauty. Adoption applies to this register, not independently to Vaeltharyn canon.
