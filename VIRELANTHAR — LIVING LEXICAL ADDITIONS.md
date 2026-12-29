@@ -19,6 +19,20 @@ For each addition record a sequential ID, adoption date, headword, lexical class
 - High Speech resonance fragment: `ra prathivél he` (optional echo matching stressed é).
 - Compatibility: spelling, stress, noun syntax and echo agreement follow Definitive Standard §§2–5. The ending is part of the indivisible borrowed root, not the productive adjective suffix -el. No conflicting headword found in the checked core lexicon.
 
+
+## L-002 — Maval di talash len koré-el
+
+- Adoption date: 2026-12-28
+- Status: ADOPTED — approved by the creator in conversation
+- Class: multiword occupational and ceremonial title
+- Pronunciation: maval di talash len koré-el (retain standard root pronunciation).
+- English: Artisan of enduringly strong tools; aspirational vocation of crafting enduring, useful artifacts that teach future makers.
+- Français : Artisan d’outils durablement solides ; vocation de créer des objets durables et utiles qui instruisent les artisans futurs.
+- Origin: Established roots maval (artisan), talash (tool), koré (strong), productive adjective suffix -el (enduring), di (possession/association), len (plural).
+- Ceremonial expansion: `Ei maval — rila sa keth talash len na kirel.` — The artisan who forges tools to teach. / L’artisan qui forge des outils pour enseigner.
+- Usage: `Mi es maval di talash len koré-el.` — I am an artisan of enduringly strong tools. / Je suis un artisan d’outils durablement solides.
+- Compatibility: A title phrase, not a new indivisible root; artifact-making is the vocational interpretation, not a new literal gloss for talash. Preserve the approved wording.
+
 ## Pending historical recovery
 
 The previously coined word for “father” was recalled by the creator on 2026-12-14. Its exact spelling and original definition must be recovered before recording it as an adopted entry. Do not invent a replacement.
