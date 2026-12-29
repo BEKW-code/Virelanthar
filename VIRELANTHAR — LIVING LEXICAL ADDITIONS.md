@@ -36,3 +36,16 @@ For each addition record a sequential ID, adoption date, headword, lexical class
 ## Pending historical recovery
 
 The previously coined word for “father” was recalled by the creator on 2026-12-14. Its exact spelling and original definition must be recovered before recording it as an adopted entry. Do not invent a replacement.
+
+
+## L-003 — váthren
+
+- Adoption date: 2026-12-28
+- Status: ADOPTED — approved by creator in conversation.
+- Class: noun (kinship).
+- Pronunciation: VAH-thren; th as in thin; primary stress on á; optional tapped or trilled r.
+- English: father.
+- Français : père.
+- Origin: Original coinage proposed 2026-11-21 in THE 77 #23 — VÁTHREN — Father, First-In Fire Rescue Robot Master Spec v1.0, inspired by the creator’s firefighter father.
+- Usage: `un váthren` — a father / un père.
+- Compatibility: independent noun root; uppercase VÁTHREN is the robot name. Previously pending historical recovery, now resolved.
