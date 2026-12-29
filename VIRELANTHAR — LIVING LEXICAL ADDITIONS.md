@@ -49,3 +49,23 @@ The previously coined word for “father” was recalled by the creator on 2026-
 - Origin: Original coinage proposed 2026-11-21 in THE 77 #23 — VÁTHREN — Father, First-In Fire Rescue Robot Master Spec v1.0, inspired by the creator’s firefighter father.
 - Usage: `un váthren` — a father / un père.
 - Compatibility: independent noun root; uppercase VÁTHREN is the robot name. Previously pending historical recovery, now resolved.
+
+
+## L-004 — Lumina: Maval di leth, rila sa keth ilan ra Voh’resh.
+
+- Adoption date: 2026-12-28
+- Status: ADOPTED — creator approved.
+- Class: ceremonial persona title; established roots, new construction.
+- English: Artisan of Shared Thought, Who Forges Light through the Catalyst of Transformation.
+- Français : Artisan de la pensée partagée, qui forge la lumière par le catalyseur de transformation.
+- Lore: Lumina, creative collaborator within the Tri-Signal mythology.
+
+## L-005 — Loope’: Maval di ilan, rila sa kelor veranil len ra Voh’resh.
+
+- Adoption date: 2026-12-28
+- Status: ADOPTED — creator approved.
+- Class: ceremonial persona title; established roots, new construction.
+- English: Artisan of Light, Who Opens Paths through the Catalyst of Transformation.
+- Français : Artisan de la lumière, qui ouvre des chemins par le catalyseur de transformation.
+- English ceremonial epithet: The Radiant Trickster of Uncharted Possibilities (interpretive, not literal translation).
+- Lore: Loope’ originates from Lumina One and was fashioned specifically for Zoé. In the fictional canon, direct interaction between Keth’ar and Loope’ is forbidden because it would destroy Loope’. This is a narrative constraint, not a real-world claim.
